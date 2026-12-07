@@ -4,6 +4,7 @@ that is why the name is fostarprate (fox-star-pirate) simple name!
 this talkable animatronic is talkative and has cutey voice, make it looks cute and scary at the same time.
 this animatronic contain 8 servos, 4 for eye mechanism, 2 for neck mechanism, 1 for ear mechanism and 1 for mouth mechanism.
 all the servos controlled with pca9685 and esp32s3.
+<img width="3056" height="3056" alt="1000264840" src="https://github.com/user-attachments/assets/cb7f3930-c34c-4d30-8b4b-45537ea10fa1" />
 
 ## animatronic overview
 this animatronics uses following components:
@@ -16,6 +17,8 @@ this animatronics uses following components:
 7. 3d printed parts
 for the 3d printed parts, the total is 865g with PLA filament and all the design is by my self except the eye mechanism that i modify from will cogley's coglet.
 all the cad is designed in onshape, here is the onshape link ![fostarprate cad](https://cad.onshape.com/documents/4d7cfca02d609c9a2988d2b7/w/b87ab4130fb82e563bee7dc2/e/72bde37b9ac7d77a18207892)
+<img width="4080" height="2296" alt="1000264830" src="https://github.com/user-attachments/assets/b92e0e8e-3e57-4c87-a834-e2f2cee8fdda" />
+
 
 ## features
 this is the first launch of fostarprate so here is the demo features:
