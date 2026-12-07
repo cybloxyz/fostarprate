@@ -21,6 +21,10 @@ this animatronics uses following components:
 7. 3d printed parts
 for the 3d printed parts, the total is 865g with PLA filament and all the design is by my self except the eye mechanism that i modify from will cogley's coglet.
 all the cad is designed in onshape, here is the onshape link ![fostarprate cad](https://cad.onshape.com/documents/4d7cfca02d609c9a2988d2b7/w/b87ab4130fb82e563bee7dc2/e/72bde37b9ac7d77a18207892)
+
+use this link if the cad link doesn't work
+https://cad.onshape.com/documents/4d7cfca02d609c9a2988d2b7/w/b87ab4130fb82e563bee7dc2/e/72bde37b9ac7d77a18207892
+
 <img width="4080" height="2296" alt="1000264830" src="https://github.com/user-attachments/assets/b92e0e8e-3e57-4c87-a834-e2f2cee8fdda" />
 
 
