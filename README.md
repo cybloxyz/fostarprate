@@ -3,7 +3,7 @@ fostarprate is a little white fox animatronic, it height about ~28cm, it only ha
 that is why the name is fostarprate (fox-star-pirate) simple name!
 this talkable animatronic is talkative and has cutey voice, make it looks cute and scary at the same time.
 this animatronic contain 8 servos, 4 for eye mechanism, 2 for neck mechanism, 1 for ear mechanism and 1 for mouth mechanism.
-all the servos controlled with pca9685 and esp32s3. here is the ![fostarprate demo video](https://www.youtube.com/shorts/IOmuoXP0hcc)
+all the servos controlled with pca9685 and esp32s3. here is the ![fostarprate demo video](https://youtube.com/shorts/Oo9JBmusVDg?si=braSEeMSV7qPCM4I)
 <img width="3056" height="3056" alt="1000264840" src="https://github.com/user-attachments/assets/cb7f3930-c34c-4d30-8b4b-45537ea10fa1" />
 
 ## animatronic overview
